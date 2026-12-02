@@ -1,0 +1,32 @@
+{
+  "note": "abstract synthetic scenarios, not Bot API wire format",
+  "cases": [
+    {
+      "id": "P1",
+      "event": "successful_payment",
+      "charge": "FAKE-CHARGE-1",
+      "order": "DEMO-ORDER",
+      "currency": "XTR",
+      "amount": 2250,
+      "expected": "allocate once"
+    },
+    {
+      "id": "P2",
+      "event": "successful_payment",
+      "charge": "FAKE-CHARGE-1",
+      "order": "DEMO-ORDER",
+      "currency": "XTR",
+      "amount": 2250,
+      "expected": "replay no effect"
+    },
+    {
+      "id": "P3",
+      "event": "successful_payment",
+      "charge": "FAKE-CHARGE-2",
+      "order": "DEMO-ORDER",
+      "currency": "XTR",
+      "amount": 2250,
+      "expected": "extra charge review/refund, no second allocation"
+    }
+  ]
+}

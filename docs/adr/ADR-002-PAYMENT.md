@@ -1,0 +1,2 @@
+# ADR-002 — Direct Stars (PROPOSED design; platform constraint)
+Source S04/S07: digital goods sold in Telegram require XTR. Choose direct per-order invoices rather than upstream top-up wallet. Avoid currency conversion ambiguity and balance liability; keep old data read-only if migrated. Other payment adapters not enabled for in-bot digital sale. Independent sales channel requires separate review. Tradeoffs: Stars settlement economics and refund semantics must be verified, owner sets XTR price; no VND net profit until settlement. D06/D07/D12.

@@ -1,0 +1,2 @@
+# ADR-004 — Durable outbox (PROPOSED)
+Payment and event committed together; DB worker claims via lease and retries. Alternative direct send after commit can lose work; Redis-only queue has dual-write gap. At-least-once external messaging, exactly-once allocation via unique constraint, not exactly-once Telegram send. Reconcile timeout and duplicate provider events, use stable delivery content. Keep queue priority and dead-letter review. D09, T11–T15.

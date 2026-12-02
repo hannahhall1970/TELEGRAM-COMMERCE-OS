@@ -1,0 +1,2 @@
+# ADR-003 — PostgreSQL authority + encrypted item-level stock (PROPOSED)
+Options stock counter, Redis lock, row-per-key PG. Choose row-per-key, unique HMAC fingerprint, AEAD ciphertext, reservation + allocation + movement. PG row locking and constraints protect concurrent buyers; Redis only cache. Cost: storage, key management, migration complexity; implement rotation and restore tests. No resale after disclosure. D04/D08/D15. Test T04–T07/T27.

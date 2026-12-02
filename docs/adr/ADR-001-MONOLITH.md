@@ -1,0 +1,2 @@
+# ADR-001 — Modular monolith (PROPOSED)
+Context: one shop, small Mac M4, limited ops budget. Options: upstream single loop unchanged; modular monolith with separated process roles; microservices. Choose shared codebase/PG + bot/API/worker processes after audit. Benefits: one transaction across stock/payment, isolated worker failures, simpler CI. Tradeoff: shared DB and deploy coupling; module boundaries enforced via tests/import rules. Revisit only when measured scaling/ownership demands it. D03/D04, F04/F10.

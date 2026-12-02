@@ -1,0 +1,52 @@
+{
+  "status": "draft",
+  "version": 1,
+  "delivery": "at_least_once",
+  "sensitive_payloads": "forbidden",
+  "events": [
+    {
+      "type": "inventory.restocked",
+      "dedup_key": "batch:<batch_id>",
+      "payload_refs": [
+        "batch_id",
+        "variant_id",
+        "added_count",
+        "available_snapshot",
+        "price_version"
+      ]
+    },
+    {
+      "type": "order.paid",
+      "dedup_key": "payment:<charge_id>",
+      "payload_refs": [
+        "order_id",
+        "payment_id"
+      ]
+    },
+    {
+      "type": "delivery.requested",
+      "dedup_key": "delivery:<group_id>",
+      "payload_refs": [
+        "order_id",
+        "group_id"
+      ]
+    },
+    {
+      "type": "refund.requested",
+      "dedup_key": "refund:<refund_id>",
+      "payload_refs": [
+        "refund_id",
+        "payment_id"
+      ]
+    },
+    {
+      "type": "notification.requested",
+      "dedup_key": "notify:<event_id>:<customer_id>:<template_version>",
+      "payload_refs": [
+        "event_id",
+        "customer_id",
+        "template_version"
+      ]
+    }
+  ]
+}

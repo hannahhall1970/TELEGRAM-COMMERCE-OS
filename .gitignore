@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+__pycache__/
+node_modules/
+.DS_Store
+upstream/Telegram-shop/
+upstream/telegram-shop-bot/

@@ -1,0 +1,44 @@
+{
+  "sku": "DEMO-12M",
+  "currency": "XTR",
+  "tiers": [
+    {
+      "min_qty": 1,
+      "unit_amount": 100
+    },
+    {
+      "min_qty": 10,
+      "unit_amount": 95
+    },
+    {
+      "min_qty": 20,
+      "unit_amount": 90
+    }
+  ],
+  "cases": [
+    {
+      "qty": 1,
+      "expected_total": 100
+    },
+    {
+      "qty": 9,
+      "expected_total": 900
+    },
+    {
+      "qty": 10,
+      "expected_total": 950
+    },
+    {
+      "qty": 19,
+      "expected_total": 1805
+    },
+    {
+      "qty": 20,
+      "expected_total": 1800
+    },
+    {
+      "qty": 25,
+      "expected_total": 2250
+    }
+  ]
+}
